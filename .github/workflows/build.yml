@@ -32,7 +32,7 @@ jobs:
       fail-fast: false
       matrix:
         arch: ["x86_64", "aarch64"]
-        fedora_version: ["43"]
+        fedora_version: ["44"]
         legacy: [false, true]
     runs-on: ${{ matrix.arch == 'aarch64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
 
